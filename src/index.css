@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-ink: 28 28 26;
+    --color-paper: 250 249 246;
+    --color-muted: 106 106 100;
+    --color-line: 231 228 221;
+    --color-accent: 47 107 90;
+    --color-accent-soft: 232 240 237;
+    --color-sand: 243 241 236;
+    --color-warm: 217 207 192;
+    color-scheme: light;
+  }
+
+  .dark {
+    --color-ink: 236 234 230;
+    --color-paper: 22 22 21;
+    --color-muted: 168 168 161;
+    --color-line: 45 45 42;
+    --color-accent: 127 198 173;
+    --color-accent-soft: 31 42 39;
+    --color-sand: 29 29 27;
+    --color-warm: 58 54 49;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans antialiased overflow-x-hidden;
+  }
+
+  ::selection {
+    background: rgb(var(--color-accent-soft));
+    color: rgb(var(--color-ink));
+  }
+
+  /* Visible focus for keyboard users */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+
+  a, button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .section-pad {
+    @apply py-20 md:py-28;
+  }
+}
+
+/* Subtle fade-in for modal */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-up {
+  animation: fadeUp 0.28s ease-out both;
+}
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out both;
+}
