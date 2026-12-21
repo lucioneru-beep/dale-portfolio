@@ -2389,48 +2389,48 @@ export const projects: Project[] = [
           {
                 "name": "Labels",
                 "cover": {
-                      "label": "Kalamansi Dishwashing Label",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/product-photography/labels/KALAMANSI.png"
                 },
                 "images": [
                       {
-                            "label": "Dishwashing Label (Empty Format 2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/Empty%20Format%20(2).png"
                       },
                       {
-                            "label": "Dishwashing Label (Empty Format 3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/Empty%20Format%20(3).png"
                       },
                       {
-                            "label": "Dishwashing Label (Empty Format 4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/Empty%20Format%20(4).png"
                       },
                       {
-                            "label": "Dishwashing Label (Empty Format)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/Empty%20Format.png"
                       },
                       {
-                            "label": "Fabric Conditioner Label",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/FABRIC%20CONDITIONER.png"
                       },
                       {
-                            "label": "Kalamansi Dishwashing Label",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/KALAMANSI.png"
                       },
                       {
-                            "label": "Lemon Dishwashing Label",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/LEMON.png"
                       },
                       {
-                            "label": "Dishwashing Label (Revision 2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/labels/REVISION%202nd.png"
                       }
@@ -2459,22 +2459,22 @@ export const projects: Project[] = [
     ],
     gallery: [
           {
-                "label": "Static Banners Ad",
+                "label": "",
                 "gradient": "#f0eae8",
                 "image": "/videos/motion-ads/STATIC%20BANNERS.mp4"
           },
           {
-                "label": "Live TikTok Banner",
+                "label": "",
                 "gradient": "#f0eae8",
                 "image": "/videos/motion-ads/LIVE%20TIKTOK%20BANNER.mp4"
           },
           {
-                "label": "Dirty Tiles Ad",
+                "label": "",
                 "gradient": "#f0eae8",
                 "image": "/videos/motion-ads/DIRTY%20TILES.mp4"
           },
           {
-                "label": "Original Soap Static Video Ad",
+                "label": "",
                 "gradient": "#f0eae8",
                 "image": "/videos/motion-ads/STATIC%20VIDEO%20-%20ORIGINAL%20SOAP.mp4"
           }
