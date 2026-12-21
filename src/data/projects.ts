@@ -120,28 +120,28 @@ export const projects: Project[] = [
           {
                 "name": "February Payday Sale",
                 "cover": {
-                      "label": "REVISE (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/payday/FEBRUARY/REVISE%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "REVISE (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/FEBRUARY/REVISE%20(2).png"
                       },
                       {
-                            "label": "REVISE (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/FEBRUARY/REVISE%20(3).png"
                       },
                       {
-                            "label": "REVISE (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/FEBRUARY/REVISE%20(4).png"
                       },
                       {
-                            "label": "REVISE",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/FEBRUARY/REVISE.png"
                       }
@@ -180,28 +180,28 @@ export const projects: Project[] = [
           {
                 "name": "March Payday Sale",
                 "cover": {
-                      "label": "JAM REVISED (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/payday/MARCH/JAM%20REVISED%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "JAM REVISED (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/MARCH/JAM%20REVISED%20(2).png"
                       },
                       {
-                            "label": "JAM REVISED (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/MARCH/JAM%20REVISED%20(3).png"
                       },
                       {
-                            "label": "JAM REVISED (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/MARCH/JAM%20REVISED%20(4).png"
                       },
                       {
-                            "label": "JAM REVISED",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/MARCH/JAM%20REVISED.png"
                       }
@@ -240,28 +240,28 @@ export const projects: Project[] = [
           {
                 "name": "October Payday Sale",
                 "cover": {
-                      "label": "Approved (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/payday/OCTOBER/Approved%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "Approved (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/OCTOBER/Approved%20(2).png"
                       },
                       {
-                            "label": "Approved (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/OCTOBER/Approved%20(3).png"
                       },
                       {
-                            "label": "Approved (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/OCTOBER/Approved%20(4).png"
                       },
                       {
-                            "label": "Approved",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/OCTOBER/Approved.png"
                       }
@@ -270,28 +270,28 @@ export const projects: Project[] = [
           {
                 "name": "December Payday Sale",
                 "cover": {
-                      "label": "JAM Approved (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/payday/DECEMBER/JAM%20Approved%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "JAM Approved (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/DECEMBER/JAM%20Approved%20(2).png"
                       },
                       {
-                            "label": "JAM Approved (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/DECEMBER/JAM%20Approved%20(3).png"
                       },
                       {
-                            "label": "JAM Approved (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/DECEMBER/JAM%20Approved%20(4).png"
                       },
                       {
-                            "label": "JAM Approved",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/payday/DECEMBER/JAM%20Approved.png"
                       }
@@ -433,42 +433,42 @@ export const projects: Project[] = [
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/Dale%20(20).png"
                       },
                       {
-                            "label": "pioneer (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20(2).png"
                       },
                       {
-                            "label": "pioneer (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20(3).png"
                       },
                       {
-                            "label": "pioneer center sm (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20center%20sm%20(2).png"
                       },
                       {
-                            "label": "pioneer center sm (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20center%20sm%20(3).png"
                       },
                       {
-                            "label": "pioneer center sm (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20center%20sm%20(4).png"
                       },
                       {
-                            "label": "pioneer center sm (5)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20center%20sm%20(5).png"
                       },
                       {
-                            "label": "pioneer center sm",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer%20center%20sm.png"
                       },
                       {
-                            "label": "pioneer",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PIONEER%20CENTER%20SUPERMART/pioneer.png"
                       }
@@ -477,13 +477,13 @@ export const projects: Project[] = [
           {
                 "name": "MC Home Depot",
                 "cover": {
-                      "label": "mc home depot",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/social/modern-trade-banners/MC%20HOME%20DEPOT/mc%20home%20depot.png"
                 },
                 "images": [
                       {
-                            "label": "mc home depot",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/MC%20HOME%20DEPOT/mc%20home%20depot.png"
                       }
@@ -507,28 +507,28 @@ export const projects: Project[] = [
           {
                 "name": "Blade",
                 "cover": {
-                      "label": "290",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/social/modern-trade-banners/BLADE/290.png"
                 },
                 "images": [
                       {
-                            "label": "290",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/BLADE/290.png"
                       },
                       {
-                            "label": "291",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/BLADE/291.png"
                       },
                       {
-                            "label": "292",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/BLADE/292.png"
                       },
                       {
-                            "label": "293",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/BLADE/293.png"
                       }
@@ -537,23 +537,23 @@ export const projects: Project[] = [
           {
                 "name": "San Roque Supermarket",
                 "cover": {
-                      "label": "239",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/social/modern-trade-banners/SAN%20ROQUE%20SUPERMARKET/239.png"
                 },
                 "images": [
                       {
-                            "label": "239",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/SAN%20ROQUE%20SUPERMARKET/239.png"
                       },
                       {
-                            "label": "240",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/SAN%20ROQUE%20SUPERMARKET/240.png"
                       },
                       {
-                            "label": "241",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/SAN%20ROQUE%20SUPERMARKET/241.png"
                       },
@@ -582,13 +582,13 @@ export const projects: Project[] = [
           {
                 "name": "Petshop.ph",
                 "cover": {
-                      "label": "approved",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/social/modern-trade-banners/PETSHOP.PH/approved.png"
                 },
                 "images": [
                       {
-                            "label": "approved",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PETSHOP.PH/approved.png"
                       },
@@ -603,7 +603,7 @@ export const projects: Project[] = [
                             "image": "/images/social/modern-trade-banners/PETSHOP.PH/Dale%20(21).png"
                       },
                       {
-                            "label": "Petshop.Ph",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PETSHOP.PH/Petshop.Ph.png"
                       }
@@ -612,28 +612,28 @@ export const projects: Project[] = [
           {
                 "name": "Pandayan Bookshop",
                 "cover": {
-                      "label": "Padayon Bookshop (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/social/modern-trade-banners/PANDAYAN%20BOOKSHOP/Padayon%20Bookshop%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "Padayon Bookshop (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PANDAYAN%20BOOKSHOP/Padayon%20Bookshop%20(2).png"
                       },
                       {
-                            "label": "Padayon Bookshop (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PANDAYAN%20BOOKSHOP/Padayon%20Bookshop%20(3).png"
                       },
                       {
-                            "label": "Padayon Bookshop",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PANDAYAN%20BOOKSHOP/Padayon%20Bookshop.png"
                       },
                       {
-                            "label": "Pandayan Bookshop",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/PANDAYAN%20BOOKSHOP/Pandayan%20Bookshop.png"
                       }
@@ -642,18 +642,18 @@ export const projects: Project[] = [
           {
                 "name": "WalterMart",
                 "cover": {
-                      "label": "356",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/social/modern-trade-banners/WALTERMART/356.png"
                 },
                 "images": [
                       {
-                            "label": "356",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/WALTERMART/356.png"
                       },
                       {
-                            "label": "357",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/social/modern-trade-banners/WALTERMART/357.png"
                       },
@@ -690,38 +690,38 @@ export const projects: Project[] = [
           {
                 "name": "Rainy Day",
                 "cover": {
-                      "label": "19",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/design/RAINY/19.png"
                 },
                 "images": [
                       {
-                            "label": "19",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/19.png"
                       },
                       {
-                            "label": "20",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/20.png"
                       },
                       {
-                            "label": "25",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/25.png"
                       },
                       {
-                            "label": "26",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/26.png"
                       },
                       {
-                            "label": "28",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/28.png"
                       },
                       {
-                            "label": "30",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/30.png"
                       },
@@ -741,22 +741,22 @@ export const projects: Project[] = [
                             "image": "/images/design/RAINY/DALE.png"
                       },
                       {
-                            "label": "Deniz (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/Deniz%20(4).png"
                       },
                       {
-                            "label": "Deniz (18)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/Deniz%20(18).png"
                       },
                       {
-                            "label": "Deniz (19)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/Deniz%20(19).png"
                       },
                       {
-                            "label": "Deniz (20)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/RAINY/Deniz%20(20).png"
                       }
@@ -765,28 +765,28 @@ export const projects: Project[] = [
           {
                 "name": "Summer",
                 "cover": {
-                      "label": "1",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/design/SUMMER/1.png"
                 },
                 "images": [
                       {
-                            "label": "1",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/SUMMER/1.png"
                       },
                       {
-                            "label": "24",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/SUMMER/24.png"
                       },
                       {
-                            "label": "27",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/SUMMER/27.png"
                       },
                       {
-                            "label": "29",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/SUMMER/29.png"
                       },
@@ -825,13 +825,13 @@ export const projects: Project[] = [
           {
                 "name": "Christmas",
                 "cover": {
-                      "label": "CHRISTMAS NASH",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/design/CHRISTMAS/CHRISTMAS%20NASH.png"
                 },
                 "images": [
                       {
-                            "label": "CHRISTMAS NASH",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHRISTMAS/CHRISTMAS%20NASH.png"
                       },
@@ -861,27 +861,27 @@ export const projects: Project[] = [
                             "image": "/images/design/CHRISTMAS/DALE%20(12).png"
                       },
                       {
-                            "label": "NASH (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHRISTMAS/NASH%20(2).png"
                       },
                       {
-                            "label": "NASH (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHRISTMAS/NASH%20(3).png"
                       },
                       {
-                            "label": "NASH (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHRISTMAS/NASH%20(4).png"
                       },
                       {
-                            "label": "NASH (5)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHRISTMAS/NASH%20(5).png"
                       },
                       {
-                            "label": "NASH",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHRISTMAS/NASH.png"
                       }
@@ -890,88 +890,88 @@ export const projects: Project[] = [
           {
                 "name": "Halloween",
                 "cover": {
-                      "label": "6",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/design/HALLOWEEN/6.png"
                 },
                 "images": [
                       {
-                            "label": "6",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/6.png"
                       },
                       {
-                            "label": "7",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/7.png"
                       },
                       {
-                            "label": "21",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/21.png"
                       },
                       {
-                            "label": "22",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/22.png"
                       },
                       {
-                            "label": "23",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/23.png"
                       },
                       {
-                            "label": "Deniz (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(3).png"
                       },
                       {
-                            "label": "Deniz (5)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(5).png"
                       },
                       {
-                            "label": "Deniz (6)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(6).png"
                       },
                       {
-                            "label": "Deniz (7)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(7).png"
                       },
                       {
-                            "label": "Deniz (8)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(8).png"
                       },
                       {
-                            "label": "Deniz (13)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(13).png"
                       },
                       {
-                            "label": "Deniz (14)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(14).png"
                       },
                       {
-                            "label": "Deniz (15)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(15).png"
                       },
                       {
-                            "label": "Deniz (16)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(16).png"
                       },
                       {
-                            "label": "Deniz (17)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz%20(17).png"
                       },
                       {
-                            "label": "Deniz",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/HALLOWEEN/Deniz.png"
                       }
@@ -980,33 +980,33 @@ export const projects: Project[] = [
           {
                 "name": "Valentine",
                 "cover": {
-                      "label": "CHRISTMAS NASH (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/design/VALENTINE/CHRISTMAS%20NASH%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "CHRISTMAS NASH (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/VALENTINE/CHRISTMAS%20NASH%20(2).png"
                       },
                       {
-                            "label": "NASH (6)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/VALENTINE/NASH%20(6).png"
                       },
                       {
-                            "label": "NASH (7)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/VALENTINE/NASH%20(7).png"
                       },
                       {
-                            "label": "NASH (8)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/VALENTINE/NASH%20(8).png"
                       },
                       {
-                            "label": "NASH (9)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/VALENTINE/NASH%20(9).png"
                       }
@@ -1015,33 +1015,33 @@ export const projects: Project[] = [
           {
                 "name": "Chinese New Year",
                 "cover": {
-                      "label": "Deniz (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/design/CHINESE%20NY/Deniz%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "Deniz (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHINESE%20NY/Deniz%20(2).png"
                       },
                       {
-                            "label": "Deniz (9)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHINESE%20NY/Deniz%20(9).png"
                       },
                       {
-                            "label": "Deniz (10)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHINESE%20NY/Deniz%20(10).png"
                       },
                       {
-                            "label": "Deniz (11)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHINESE%20NY/Deniz%20(11).png"
                       },
                       {
-                            "label": "Deniz (12)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/design/CHINESE%20NY/Deniz%20(12).png"
                       }
@@ -1052,93 +1052,93 @@ export const projects: Project[] = [
           {
                 "name": "Rainy Day",
                 "cover": {
-                      "label": "162",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/RAINY/162.png"
                 },
                 "images": [
                       {
-                            "label": "162",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/162.png"
                       },
                       {
-                            "label": "163",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/163.png"
                       },
                       {
-                            "label": "164",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/164.png"
                       },
                       {
-                            "label": "165",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/165.png"
                       },
                       {
-                            "label": "166",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/166.png"
                       },
                       {
-                            "label": "167",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/167.png"
                       },
                       {
-                            "label": "168",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/168.png"
                       },
                       {
-                            "label": "169",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/169.png"
                       },
                       {
-                            "label": "170",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/170.png"
                       },
                       {
-                            "label": "171",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/171.png"
                       },
                       {
-                            "label": "173",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/173.png"
                       },
                       {
-                            "label": "174",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/174.png"
                       },
                       {
-                            "label": "175",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/175.png"
                       },
                       {
-                            "label": "176",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/176.png"
                       },
                       {
-                            "label": "177",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/177.png"
                       },
                       {
-                            "label": "178",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/178.png"
                       },
                       {
-                            "label": "179",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY/179.png"
                       }
@@ -1242,98 +1242,98 @@ export const projects: Project[] = [
           {
                 "name": "Rainy Day 3",
                 "cover": {
-                      "label": "DENIZ (34)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/RAINY%203/DENIZ%20(34).png"
                 },
                 "images": [
                       {
-                            "label": "DENIZ (34)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(34).png"
                       },
                       {
-                            "label": "DENIZ (35)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(35).png"
                       },
                       {
-                            "label": "DENIZ (36)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(36).png"
                       },
                       {
-                            "label": "DENIZ (37)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(37).png"
                       },
                       {
-                            "label": "DENIZ (38)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(38).png"
                       },
                       {
-                            "label": "DENIZ (39)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(39).png"
                       },
                       {
-                            "label": "DENIZ (40)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(40).png"
                       },
                       {
-                            "label": "DENIZ (41)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(41).png"
                       },
                       {
-                            "label": "DENIZ (42)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(42).png"
                       },
                       {
-                            "label": "DENIZ (43)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(43).png"
                       },
                       {
-                            "label": "DENIZ (44)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(44).png"
                       },
                       {
-                            "label": "DENIZ (45)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(45).png"
                       },
                       {
-                            "label": "DENIZ (46)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(46).png"
                       },
                       {
-                            "label": "DENIZ (47)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(47).png"
                       },
                       {
-                            "label": "DENIZ (48)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(48).png"
                       },
                       {
-                            "label": "DENIZ (49)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(49).png"
                       },
                       {
-                            "label": "DENIZ (50)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(50).png"
                       },
                       {
-                            "label": "DENIZ (51)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/RAINY%203/DENIZ%20(51).png"
                       }
@@ -1342,93 +1342,93 @@ export const projects: Project[] = [
           {
                 "name": "Summer",
                 "cover": {
-                      "label": "1",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/SUMMER/1.png"
                 },
                 "images": [
                       {
-                            "label": "1",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/1.png"
                       },
                       {
-                            "label": "2",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/2.png"
                       },
                       {
-                            "label": "3",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/3.png"
                       },
                       {
-                            "label": "4",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/4.png"
                       },
                       {
-                            "label": "5",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/5.png"
                       },
                       {
-                            "label": "6",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/6.png"
                       },
                       {
-                            "label": "7",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/7.png"
                       },
                       {
-                            "label": "8",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/8.png"
                       },
                       {
-                            "label": "9",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/9.png"
                       },
                       {
-                            "label": "10",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/10.png"
                       },
                       {
-                            "label": "11",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/11.png"
                       },
                       {
-                            "label": "12",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/12.png"
                       },
                       {
-                            "label": "13",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/13.png"
                       },
                       {
-                            "label": "14",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/14.png"
                       },
                       {
-                            "label": "15",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/15.png"
                       },
                       {
-                            "label": "16",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/16.png"
                       },
                       {
-                            "label": "17",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER/17.png"
                       }
@@ -1437,88 +1437,88 @@ export const projects: Project[] = [
           {
                 "name": "Summer 2",
                 "cover": {
-                      "label": "116",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/SUMMER%202/116.png"
                 },
                 "images": [
                       {
-                            "label": "116",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/116.png"
                       },
                       {
-                            "label": "117",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/117.png"
                       },
                       {
-                            "label": "118",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/118.png"
                       },
                       {
-                            "label": "119",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/119.png"
                       },
                       {
-                            "label": "120",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/120.png"
                       },
                       {
-                            "label": "121",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/121.png"
                       },
                       {
-                            "label": "122",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/122.png"
                       },
                       {
-                            "label": "123",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/123.png"
                       },
                       {
-                            "label": "124",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/124.png"
                       },
                       {
-                            "label": "125",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/125.png"
                       },
                       {
-                            "label": "126",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/126.png"
                       },
                       {
-                            "label": "127",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/127.png"
                       },
                       {
-                            "label": "128",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/128.png"
                       },
                       {
-                            "label": "129",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/129.png"
                       },
                       {
-                            "label": "130",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/130.png"
                       },
                       {
-                            "label": "131",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/SUMMER%202/131.png"
                       }
@@ -1527,83 +1527,83 @@ export const projects: Project[] = [
           {
                 "name": "Valentines",
                 "cover": {
-                      "label": "NASH - SHOPEE CHRYSLER (21)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(21).png"
                 },
                 "images": [
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (21)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(21).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (22)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(22).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (23)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(23).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (24)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(24).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (25)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(25).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (26)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(26).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (27)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(27).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (28)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(28).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (29)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(29).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (30)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(30).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (31)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(31).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (32)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(32).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (33)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(33).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (34)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(34).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (35)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/VALENTINES/NASH%20-%20SHOPEE%20CHRYSLER%20(35).png"
                       }
@@ -1612,83 +1612,83 @@ export const projects: Project[] = [
           {
                 "name": "Chinese New Year",
                 "cover": {
-                      "label": "DENIZ (19)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/CHINESE%20NY/DENIZ%20(19).png"
                 },
                 "images": [
                       {
-                            "label": "DENIZ (19)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(19).png"
                       },
                       {
-                            "label": "DENIZ (20)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(20).png"
                       },
                       {
-                            "label": "DENIZ (21)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(21).png"
                       },
                       {
-                            "label": "DENIZ (22)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(22).png"
                       },
                       {
-                            "label": "DENIZ (23)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(23).png"
                       },
                       {
-                            "label": "DENIZ (24)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(24).png"
                       },
                       {
-                            "label": "DENIZ (25)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(25).png"
                       },
                       {
-                            "label": "DENIZ (26)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(26).png"
                       },
                       {
-                            "label": "DENIZ (27)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(27).png"
                       },
                       {
-                            "label": "DENIZ (28)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(28).png"
                       },
                       {
-                            "label": "DENIZ (29)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(29).png"
                       },
                       {
-                            "label": "DENIZ (30)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(30).png"
                       },
                       {
-                            "label": "DENIZ (31)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(31).png"
                       },
                       {
-                            "label": "DENIZ (32)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(32).png"
                       },
                       {
-                            "label": "DENIZ (33)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHINESE%20NY/DENIZ%20(33).png"
                       }
@@ -1697,93 +1697,93 @@ export const projects: Project[] = [
           {
                 "name": "Christmas",
                 "cover": {
-                      "label": "216",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/CHRISTMAS/216.png"
                 },
                 "images": [
                       {
-                            "label": "216",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/216.png"
                       },
                       {
-                            "label": "217",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/217.png"
                       },
                       {
-                            "label": "218",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/218.png"
                       },
                       {
-                            "label": "219",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/219.png"
                       },
                       {
-                            "label": "220",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/220.png"
                       },
                       {
-                            "label": "221",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/221.png"
                       },
                       {
-                            "label": "222",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/222.png"
                       },
                       {
-                            "label": "223",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/223.png"
                       },
                       {
-                            "label": "224",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/224.png"
                       },
                       {
-                            "label": "225",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/225.png"
                       },
                       {
-                            "label": "226",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/226.png"
                       },
                       {
-                            "label": "227",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/227.png"
                       },
                       {
-                            "label": "228",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/228.png"
                       },
                       {
-                            "label": "229",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/229.png"
                       },
                       {
-                            "label": "230",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/230.png"
                       },
                       {
-                            "label": "231",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/231.png"
                       },
                       {
-                            "label": "232",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS/232.png"
                       }
@@ -1792,103 +1792,103 @@ export const projects: Project[] = [
           {
                 "name": "Christmas 2",
                 "cover": {
-                      "label": "NASH - SHOPEE CHRYSLER (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(2).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(3).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(4).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (5)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(5).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (6)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(6).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (7)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(7).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (8)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(8).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (9)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(9).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (10)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(10).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (11)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(11).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (12)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(12).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (13)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(13).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (14)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(14).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (15)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(15).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (16)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(16).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (17)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(17).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (18)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(18).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (19)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(19).png"
                       },
                       {
-                            "label": "NASH - SHOPEE CHRYSLER (20)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%202/NASH%20-%20SHOPEE%20CHRYSLER%20(20).png"
                       }
@@ -1897,88 +1897,88 @@ export const projects: Project[] = [
           {
                 "name": "Christmas 3",
                 "cover": {
-                      "label": "NASH - SHOPEE CHRYSLER",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/CHRISTMAS%203/NASH%20-%20SHOPEE%20CHRYSLER.png"
                 },
                 "images": [
                       {
-                            "label": "NASH - SHOPEE CHRYSLER",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASH%20-%20SHOPEE%20CHRYSLER.png"
                       },
                       {
-                            "label": "NASSSHHH!!! (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(2).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(3).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(4).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (5)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(5).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (6)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(6).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (7)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(7).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (8)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(8).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (9)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(9).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (10)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(10).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (11)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(11).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (12)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(12).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (13)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(13).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (14)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(14).png"
                       },
                       {
-                            "label": "NASSSHHH!!! (15)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!%20(15).png"
                       },
                       {
-                            "label": "NASSSHHH!!!",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/CHRISTMAS%203/NASSSHHH!!!.png"
                       }
@@ -1987,93 +1987,93 @@ export const projects: Project[] = [
           {
                 "name": "Halloween",
                 "cover": {
-                      "label": "181",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/HALLOWEEN/181.png"
                 },
                 "images": [
                       {
-                            "label": "181",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/181.png"
                       },
                       {
-                            "label": "182",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/182.png"
                       },
                       {
-                            "label": "183",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/183.png"
                       },
                       {
-                            "label": "184",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/184.png"
                       },
                       {
-                            "label": "185",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/185.png"
                       },
                       {
-                            "label": "186",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/186.png"
                       },
                       {
-                            "label": "187",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/187.png"
                       },
                       {
-                            "label": "188",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/188.png"
                       },
                       {
-                            "label": "189",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/189.png"
                       },
                       {
-                            "label": "190",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/190.png"
                       },
                       {
-                            "label": "191",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/191.png"
                       },
                       {
-                            "label": "192",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/192.png"
                       },
                       {
-                            "label": "193",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/193.png"
                       },
                       {
-                            "label": "194",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/194.png"
                       },
                       {
-                            "label": "195",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/195.png"
                       },
                       {
-                            "label": "196",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/196.png"
                       },
                       {
-                            "label": "197",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN/197.png"
                       }
@@ -2082,73 +2082,73 @@ export const projects: Project[] = [
           {
                 "name": "Halloween 2",
                 "cover": {
-                      "label": "DENIZ (2)",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/banners/HALLOWEEN%202/DENIZ%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "DENIZ (2)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(2).png"
                       },
                       {
-                            "label": "DENIZ (3)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(3).png"
                       },
                       {
-                            "label": "DENIZ (4)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(4).png"
                       },
                       {
-                            "label": "DENIZ (5)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(5).png"
                       },
                       {
-                            "label": "DENIZ (6)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(6).png"
                       },
                       {
-                            "label": "DENIZ (7)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(7).png"
                       },
                       {
-                            "label": "DENIZ (8)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(8).png"
                       },
                       {
-                            "label": "DENIZ (9)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(9).png"
                       },
                       {
-                            "label": "DENIZ (10)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(10).png"
                       },
                       {
-                            "label": "DENIZ (11)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(11).png"
                       },
                       {
-                            "label": "DENIZ (12)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(12).png"
                       },
                       {
-                            "label": "DENIZ (13)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(13).png"
                       },
                       {
-                            "label": "DENIZ (14)",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/banners/HALLOWEEN%202/DENIZ%20(14).png"
                       }
@@ -2179,208 +2179,208 @@ export const projects: Project[] = [
           {
                 "name": "Product Photo Templates",
                 "cover": {
-                      "label": "27",
+                      "label": "",
                       "gradient": "#eceae7",
                       "image": "/images/product-photography/27.png"
                 },
                 "images": [
                       {
-                            "label": "27",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/27.png"
                       },
                       {
-                            "label": "28",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/28.png"
                       },
                       {
-                            "label": "29",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/29.png"
                       },
                       {
-                            "label": "30",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/30.png"
                       },
                       {
-                            "label": "31",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/31.png"
                       },
                       {
-                            "label": "32",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/32.png"
                       },
                       {
-                            "label": "33",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/33.png"
                       },
                       {
-                            "label": "34",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/34.png"
                       },
                       {
-                            "label": "35",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/35.png"
                       },
                       {
-                            "label": "36",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/36.png"
                       },
                       {
-                            "label": "37",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/37.png"
                       },
                       {
-                            "label": "38",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/38.png"
                       },
                       {
-                            "label": "39",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/39.png"
                       },
                       {
-                            "label": "40",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/40.png"
                       },
                       {
-                            "label": "41",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/41.png"
                       },
                       {
-                            "label": "42",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/42.png"
                       },
                       {
-                            "label": "43",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/43.png"
                       },
                       {
-                            "label": "44",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/44.png"
                       },
                       {
-                            "label": "45",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/45.png"
                       },
                       {
-                            "label": "46",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/46.png"
                       },
                       {
-                            "label": "47",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/47.png"
                       },
                       {
-                            "label": "48",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/48.png"
                       },
                       {
-                            "label": "49",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/49.png"
                       },
                       {
-                            "label": "50",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/50.png"
                       },
                       {
-                            "label": "51",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/51.png"
                       },
                       {
-                            "label": "52",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/52.png"
                       },
                       {
-                            "label": "54",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/54.png"
                       },
                       {
-                            "label": "55",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/55.png"
                       },
                       {
-                            "label": "56",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/56.png"
                       },
                       {
-                            "label": "57",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/57.png"
                       },
                       {
-                            "label": "58",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/58.png"
                       },
                       {
-                            "label": "59",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/59.png"
                       },
                       {
-                            "label": "60",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/60.png"
                       },
                       {
-                            "label": "61",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/61.png"
                       },
                       {
-                            "label": "62",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/62.png"
                       },
                       {
-                            "label": "63",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/63.png"
                       },
                       {
-                            "label": "64",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/64.png"
                       },
                       {
-                            "label": "65",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/65.png"
                       },
                       {
-                            "label": "66",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/66.png"
                       },
                       {
-                            "label": "67",
+                            "label": "",
                             "gradient": "#eceae7",
                             "image": "/images/product-photography/67.png"
                       }
@@ -2503,43 +2503,43 @@ export const projects: Project[] = [
           {
                 "name": "Flyers",
                 "cover": {
-                      "label": "Flyer Back (2)",
+                      "label": "",
                       "gradient": "#eaedef",
                       "image": "/images/trade-collateral/flyers/BACK%20(2).png"
                 },
                 "images": [
                       {
-                            "label": "Flyer Back (2)",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/BACK%20(2).png"
                       },
                       {
-                            "label": "Flyer Back",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/BACK.png"
                       },
                       {
-                            "label": "Flyer Front",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/FRONT.png"
                       },
                       {
-                            "label": "Naturezyme Flyer (Back 1)",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/Naturezyme%20Flyers%20back%201.png"
                       },
                       {
-                            "label": "Naturezyme Flyer (Front 1)",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/Naturezyme%20Flyers%20front%201.png"
                       },
                       {
-                            "label": "Naturezyme Flyer (Front 2)",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/Naturezyme%20Flyers%20front%202.png"
                       },
                       {
-                            "label": "Revised Naturezyme Flyer",
+                            "label": "",
                             "gradient": "#eaedef",
                             "image": "/images/trade-collateral/flyers/REVISED%20NATUREZYME.png"
                       }
@@ -2550,103 +2550,103 @@ export const projects: Project[] = [
           {
                     "name": "Helmet Spray Presentation",
                     "cover": {
-                              "label": "Slide 1",
+                              "label": "",
                               "gradient": "#eaedef",
                               "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_1.png"
                     },
                     "images": [
                               {
-                                        "label": "Slide 1",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_1.png"
                               },
                               {
-                                        "label": "Slide 2",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_2.png"
                               },
                               {
-                                        "label": "Slide 3",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_3.png"
                               },
                               {
-                                        "label": "Slide 4",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_4.png"
                               },
                               {
-                                        "label": "Slide 5",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_5.png"
                               },
                               {
-                                        "label": "Slide 6",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_6.png"
                               },
                               {
-                                        "label": "Slide 7",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_7.png"
                               },
                               {
-                                        "label": "Slide 8",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_8.png"
                               },
                               {
-                                        "label": "Slide 9",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_9.png"
                               },
                               {
-                                        "label": "Slide 10",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_10.png"
                               },
                               {
-                                        "label": "Slide 11",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_11.png"
                               },
                               {
-                                        "label": "Slide 12",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_12.png"
                               },
                               {
-                                        "label": "Slide 13",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_13.png"
                               },
                               {
-                                        "label": "Slide 14",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_14.png"
                               },
                               {
-                                        "label": "Slide 15",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_15.png"
                               },
                               {
-                                        "label": "Slide 16",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_16.png"
                               },
                               {
-                                        "label": "Slide 17",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_17.png"
                               },
                               {
-                                        "label": "Slide 18",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_18.png"
                               },
                               {
-                                        "label": "Slide 19",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/documents/presentations/helmet-spray/Helmet-Spray-Presentation_page_19.png"
                               }
@@ -2657,38 +2657,38 @@ export const projects: Project[] = [
           {
                     "name": "Display Rack Naturzyme",
                     "cover": {
-                              "label": "Front (2)",
+                              "label": "",
                               "gradient": "#eaedef",
                               "image": "/images/trade-collateral/display-rack/FRONT%20(2).png"
                     },
                     "images": [
                               {
-                                        "label": "Front (2)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/FRONT%20(2).png"
                               },
                               {
-                                        "label": "Back (2)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/BACK%20(2).png"
                               },
                               {
-                                        "label": "Left Side (2)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/LEFT-SIDE%20(2).png"
                               },
                               {
-                                        "label": "Left Side (3)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/LEFT-SIDE%20(3).png"
                               },
                               {
-                                        "label": "Right/Left Side (2)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/RIGHT-LEFT-SIDE%20(2).png"
                               },
                               {
-                                        "label": "Right Side (2)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/RIGHT-SIDE%20(2).png"
                               },
@@ -2702,38 +2702,38 @@ export const projects: Project[] = [
           {
                     "name": "Display Rack Petzyme",
                     "cover": {
-                              "label": "Front",
+                              "label": "",
                               "gradient": "#eaedef",
                               "image": "/images/trade-collateral/display-rack/FRONT.png"
                     },
                     "images": [
                               {
-                                        "label": "Front",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/FRONT.png"
                               },
                               {
-                                        "label": "Back",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/BACK.png"
                               },
                               {
-                                        "label": "Left Side",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/LEFT-SIDE.png"
                               },
                               {
-                                        "label": "Right/Left Side",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/RIGHT-LEFT-SIDE.png"
                               },
                               {
-                                        "label": "Right/Left Side (3)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/RIGHT-LEFT-SIDE%20(3).png"
                               },
                               {
-                                        "label": "Right/Left Side (4)",
+                                        "label": "",
                                         "gradient": "#eaedef",
                                         "image": "/images/trade-collateral/display-rack/RIGHT-LEFT-SIDE%20(4).png"
                               },
