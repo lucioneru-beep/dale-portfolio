@@ -2747,28 +2747,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'lucio-portfolio-current',
-    title: '3D Interactive Freelance Portfolio Website',
-    category: 'web',
-    summary: 'Current freelance portfolio website with an interactive 3D/workspace-style presentation.',
-    role: 'Web Developer (Freelance)',
-    tools: ['HTML', 'CSS', 'JavaScript', 'Three.js', 'GSAP', 'Vercel'],
-    thumbnail: {
-      label: 'Freelance Portfolio Website',
-      gradient: '#e8edeb',
-      image: '/images/web/lucio-neru-portfolio-site-thumb.png',
-    },
-    details:
-      'A freelance portfolio website built for Lucio Neru, featuring an interactive workspace-style experience. The site presents projects, gallery, skills, and contact information through an engaging visual interface designed to showcase creative work in a memorable way.',
-    highlights: [
-      'Built an interactive portfolio experience with a creative workspace presentation',
-      'Showcased projects, gallery, skills, and contact sections in one site',
-      'Used animation/interactive UI to make the portfolio more engaging',
-      'Current freelance portfolio website, deployed on Vercel',
-    ],
-    link: 'https://lucio-neru-portfolio-site.vercel.app/',
-  },
-  {
     id: 'lucio-portfolio',
     title: 'Freelance Portfolio Website',
     category: 'web',
